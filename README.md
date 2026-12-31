@@ -9,6 +9,7 @@
 | `tdd.html` | テスト駆動開発（送料の計算） | `user00-practice/01_tdd_java-student` |
 | `dice.html` | オブジェクト指向（サイコロ対決） | `user00-practice/janken-oop-taiken-student` |
 | `notify.html` | 通知プログラムの失敗を直す（パン屋のお知らせ） | `telcation/notify-lab` |
+| `api.html` | API 連携（喫茶店の表示板と次のバス） | `user00-practice/api-renkei-taiken-student` |
 
 機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
@@ -17,7 +18,7 @@
 - 本編の答えが先に分からないように、題材は本編と変えています。
 - 練習の答えは JavaScript の中に入っていて、公開すると誰でも読めます。成績の評価には使わないでください。
 - 進み具合と報告書は、開いているタブの中だけに残ります。サーバーには何も送りません。
-- 画面の Java・Python のコードと動きは、JavaScript で再現しています。`library-app.js`・`tdd-code.js`・`dice-code.js`・`notify-code.js` を変えたら、画面の動きも同じになるように直してください。
+- 画面の Java・Python のコードと動きは、JavaScript で再現しています。`library-app.js`・`tdd-code.js`・`dice-code.js`・`notify-code.js`・`api-code.js` を変えたら、画面の動きも同じになるように直してください。
 
 ## ファイル
 
@@ -26,3 +27,4 @@
 - TDD：`tdd.html`・`tdd.js`・`tdd-code.js`
 - サイコロ対決：`dice.html`・`dice.js`・`dice-code.js`
 - 通知プログラム：`notify.html`・`notify.js`・`notify-code.js`。画面に出る鍵は作りものです
+- API 連携：`api.html`・`api.js`・`api-code.js`。画面に出るバス会社と鍵は作りものです
