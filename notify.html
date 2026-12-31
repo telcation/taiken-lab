@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>通知プログラムの失敗を直す｜体験ラボ</title>
+<meta name="claude:search" content="パン屋のお知らせを送る Python のコードを題材に、通知の失敗例を直す練習ページ。同じメールが何回も届く、ほかの人の宛先が見える、鍵を公開してしまう、の3つの課題がある。白い背景の日本語のページ。メール送信、LINE 通知、トークンの守り方の練習。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="practice.css">
+<style>
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;list-style:none;margin:0 0 18px;padding:0}
+.flow li{position:relative;border:3px solid #6d7f96;border-radius:10px;padding:10px 14px}
+.flow li+li::before{content:"→";position:absolute;left:-32px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:bold;color:var(--blue)}
+.flow b{display:block}.flow .on{border-color:var(--blue);background:var(--pale)}.flow .ng{border-color:var(--ng);background:#fdeceb}
+.boxes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}.boxes.three{grid-template-columns:repeat(3,1fr)}
+.boxes section{border:2px solid #6d7f96;border-radius:10px;padding:12px 16px;overflow-wrap:anywhere}.boxes p{margin:0 0 8px}.boxes p>b:first-child:not(.good,.bad){display:block;color:var(--blue)}
+.boxes ul,.log{list-style:none;margin:0;padding:0}.boxes li,.log li{border-top:1px solid var(--line);padding:4px 0}
+.log{height:170px;overflow:auto;border:2px solid var(--line);border-radius:8px;padding:4px 14px;margin-bottom:18px}.log li:first-child{border:0}
+.good{color:var(--ok)}.bad{color:var(--ng)}.body{white-space:pre-line;display:block}
+mark{background:#ffe0bf;color:var(--ng);font-weight:bold}
+.opts [data-row]{font-family:Consolas,"BIZ UDGothic","MS Gothic",monospace;overflow-wrap:anywhere}
+.line{background:var(--warm);border-radius:10px;padding:18px 22px;margin-top:34px}.line li{margin-bottom:6px}
+@media(max-width:1200px){.boxes.three{grid-template-columns:1fr}}
+@media(max-width:700px){.flow,.boxes{grid-template-columns:minmax(0,1fr)}.flow li+li::before{content:"↓";left:50%;top:-19px}}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><a href="index.html">← 体験ラボの一覧</a><h1>通知プログラムの失敗を直す</h1></div></header>
+<nav id="tabs" aria-label="課題"></nav>
+<main><section id="task" aria-live="polite"></section><section id="bench"></section></main>
+<section class="next"><h2>本物のコードで試す</h2><p>本編は「講座のお知らせ」です。PyCharm で「リポジトリのクローン」を選び、次の URL を貼り付けます。自分の PC の中だけで動く練習用の受信箱へ、Python からメールを送ります。外には何も送りません。</p><p><code>https://github.com/telcation/notify-lab.git</code></p></section>
+<section class="line"><h2>自分の LINE でも試したい人へ</h2><p>LINE へ送るには、公式アカウントの用意、鍵（トークン）の発行、宛先の番号調べが必要です。設定が多く、画面も変わりやすいので、<b>AI に相談しながら進めてください</b>。</p>
+<ul><li><b>鍵の値は、AI に貼らないでください。</b>コードを見せるときは、鍵の部分を「＊＊＊」に置き換えます。画面の写真にも、鍵が写っていないかを確かめます。</li><li>宛先は自分だけにします。ほかの人やグループには送りません。</li><li>最初の相談の例：「LINE の Messaging API で、自分だけに通知を送る Python を作りたいです。初心者なので、手順を1つずつ教えてください。鍵の値は見せません。」</li></ul></section>
+<p class="small">このページは、Python とメール・LINE の動きを練習用に再現したものです。実際には何も送っていません。名前・アドレス・鍵は、すべて練習用の作りものです。</p>
+</div><script src="practice.js"></script><script src="notify-code.js"></script><script src="notify.js"></script></body></html>
