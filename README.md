@@ -12,7 +12,7 @@
 | `api.html` | API 連携（喫茶店の表示板と次のバス） | `user00-practice/api-renkei-taiken-student` |
 | `flower.html` | HTML/CSS フレームワーク（花店のページ） | `user00-practice/html-css-experience-materials` |
 | `order.html` | リアクティブ Web アプリ（フードコートの呼び出し画面） | `user00-practice/reactive-taiken-student` |
-| `change.html` | 要件・仕様変更（水族館の入館料） | `user00-practice/reqchange-taiken-student` |
+| `change.html` | 要件・仕様変更（水族館の入館料） | `user00-practice/reqchange-taiken-student`（Java）、`user00-practice/reqchange-taiken-python-student`（Python） |
 
 機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
