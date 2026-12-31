@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>リアクティブ Web アプリ｜体験ラボ</title>
+<meta name="claude:search" content="フードコートの呼び出し画面を題材に、リアクティブな Web アプリを学ぶ練習ページ。サーバーに聞きに行く方法、知らせてもらう方法、電波が切れたときの備えの3つの課題がある。10分間の動きを横長の図で比べる、白い背景の日本語のページ。ポーリング、WebSocket、Socket.IO の練習。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="practice.css">
+<style>
+#time{border:3px solid #6d7f96;border-radius:10px;padding:14px 16px;margin-bottom:18px}
+.lane{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 12px;align-items:center;margin-bottom:12px}
+.lane b{line-height:1.4}
+.track{position:relative;height:44px;background:#e3e9f1;border-radius:6px;overflow:hidden}
+.track span{position:absolute;top:0;bottom:0;display:flex;align-items:center;padding-left:10px;white-space:nowrap;font-weight:bold;overflow:hidden}
+.cook{background:#ffd9b5}.good{background:var(--ok);color:#fff}.wrong{background:var(--ng);color:#fff}.lost{background:#4a5a70;color:#fff}
+.net i{position:absolute;top:8px;bottom:8px;width:3px;margin-left:-1px;background:var(--blue)}
+.net u{position:absolute;top:19px;height:6px;background:var(--blue)}
+.net em{position:absolute;top:10px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--orange);border:3px solid #fff}
+.scale{display:flex;justify-content:space-between;font-weight:bold}
+.go .track{animation:go 1.6s linear}@keyframes go{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px}
+.nums div{border:2px solid #6d7f96;border-radius:8px;padding:8px 14px}.nums dt{line-height:1.4}.nums dd{margin:0;font-size:24px;font-weight:bold}
+.nums .n{border-color:var(--ng)}.nums .n dd{color:var(--ng)}.nums .y{border-color:var(--ok)}.nums .y dd{color:var(--ok)}
+.key{margin:0}
+#code{max-height:640px}
+@media(max-width:700px){.lane,.nums{grid-template-columns:minmax(0,1fr)}.lane.end>:first-child{display:none}.track span{padding-left:6px}}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><a href="index.html">← 体験ラボの一覧</a><h1>リアクティブ Web アプリ</h1></div></header>
+<nav id="tabs" aria-label="課題"></nav>
+<main><section id="task" aria-live="polite"></section><section id="bench"></section></main>
+<section class="next"><h2>本物のコードで試す</h2><p>本編は「教室チャット」です。聞きに行く方法と、知らせてもらう方法の2つで作ったチャットを、教室のみんなで使って比べます。PyCharm や VSCode で「リポジトリのクローン」を選び、次の URL を貼り付けます。始め方は、クローンした中の README.md にあります。</p><p><code>https://github.com/user00-practice/reactive-taiken-student.git</code></p><p>チャットは、参加している全員に見えます。名前は、本名ではなくニックネームを入れます。</p></section>
+<p class="small">このページは、10分間の動きを早送りで再現したものです。実際にはどこにも送っていません。お店と番号は、練習用の作りものです。</p>
+</div><script src="practice.js"></script><script src="order-code.js"></script><script src="order.js"></script></body></html>
