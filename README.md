@@ -9,7 +9,7 @@
 | `tdd.html` | テスト駆動開発（送料の計算） | `user00-practice/01_tdd_java-student` |
 | `dice.html` | オブジェクト指向（サイコロ対決） | `user00-practice/janken-oop-taiken-student` |
 
-制御体験ラボ（`telcation/control-lab`）へは、入口からリンクしています。
+機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
 ## 決まり
 
