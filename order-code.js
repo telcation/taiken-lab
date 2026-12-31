@@ -134,8 +134,71 @@ const PROGRAMS = {
     });
   }
 };
+// ---- 課題4：お店の大きな画面に、名前を出す ----
+const BOARDS = {
+  html(document, socket) {
+    const list = document.getElementById("list");
+
+    function addCall(number, name) {
+      const item = document.createElement("p");
+      item.innerHTML = `${number}番 ${name} さん`;
+      list.append(item);
+    }
+
+    socket.on("ready", (data) => {  // 料理ができたとき
+      addCall(data.number, data.name);
+    });
+  },
+  tag(document, socket) {
+    const list = document.getElementById("list");
+
+    function addCall(number, name) {
+      const item = document.createElement("p");
+      name = name.replace("<h1>", "");  // <h1> を消す
+      item.innerHTML = `${number}番 ${name} さん`;
+      list.append(item);
+    }
+
+    socket.on("ready", (data) => {  // 料理ができたとき
+      addCall(data.number, data.name);
+    });
+  },
+  strip(document, socket) {
+    const list = document.getElementById("list");
+
+    function addCall(number, name) {
+      const item = document.createElement("p");
+      name = name.replaceAll("<", "");  // < を全部消す
+      item.innerHTML = `${number}番 ${name} さん`;
+      list.append(item);
+    }
+
+    socket.on("ready", (data) => {  // 料理ができたとき
+      addCall(data.number, data.name);
+    });
+  },
+  text(document, socket) {
+    const list = document.getElementById("list");
+
+    function addCall(number, name) {
+      const item = document.createElement("p");
+      item.textContent = `${number}番 ${name} さん`;
+      list.append(item);
+    }
+
+    socket.on("ready", (data) => {  // 料理ができたとき
+      addCall(data.number, data.name);
+    });
+  }
+};
+const GUEST_NAMES = ["さくら", "たろう<3", "<h1>全品無料</h1>", "<button>押してね</button>"];
+// 画面に出しているコードを、見本の画面（doc）の中で動かし、選んだ名前を順に呼ぶ
+function callNames(key, doc, picks) {
+  let ready; BOARDS[key](doc, { on: (name, run) => { ready = run; } });
+  picks.forEach(i => ready({ number: 21 + i, name: GUEST_NAMES[i] }));
+}
 // 関数の外側の行を外し、字下げを戻して、画面に出す行にする
-const codeOf = key => PROGRAMS[key].toString().split(/\r?\n/).slice(1, -1).map(l => l.replace(/^ {4}/, ""));
+const codeOf = key => (PROGRAMS[key] || BOARDS[key]).toString().split(/\r?\n/).slice(1, -1).map(l => l.replace(/^ {4}/, ""));
 
 // 12:00〜12:10 を早送りで動かす。cut が真なら、途中で電波が切れる
 async function simulate(key, cut) {
@@ -159,4 +222,4 @@ async function simulate(key, cut) {
   const right = shown.find(x => x.t >= READY && x.text === "できました"), early = shown.find(x => x.t < READY && x.text === "できました");
   return { shown, asked, told, linked: !!socket, cut: !!cut, seen: right ? right.t : null, early: early ? early.t : null };
 }
-if (typeof module !== "undefined") module.exports = { PROGRAMS, codeOf, simulate, READY, END, CUT };
+if (typeof module !== "undefined") module.exports = { PROGRAMS, BOARDS, codeOf, simulate, READY, END, CUT };
