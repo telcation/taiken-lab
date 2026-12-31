@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>要件・仕様変更｜体験ラボ</title>
+<meta name="claude:search" content="水族館の入館料の変更を題材に、変更の依頼への対応を学ぶ練習ページ。あいまいな依頼を確かめる、影響するファイルを検索で探す、決まったことがまた変わったときに直す、の3つの課題がある。Java のコードと結果の表が並ぶ、白い背景の日本語のページ。要件の確認、影響範囲の調査、回帰テストの練習。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="practice.css">
+<style>
+.mail{border:3px solid var(--blue);border-radius:10px;margin-bottom:20px;overflow:hidden}
+.mail h3{margin:0;padding:8px 16px;background:var(--blue);color:#fff}.mail p{margin:0;padding:12px 16px;font-size:20px}
+.sheet{border-collapse:collapse;width:100%;margin-bottom:18px}.sheet caption{text-align:left;font-weight:bold;font-size:21px;padding-bottom:4px}
+.sheet th,.sheet td{border:2px solid var(--line);padding:6px 10px;text-align:left}.sheet thead th{background:var(--pale)}
+.sheet .n{background:#fdeceb;color:var(--ng);font-weight:bold}.sheet .y{background:#e2f5e9}
+.fees{table-layout:fixed}#ex{margin-bottom:22px}
+.sheet small{display:block;font-size:18px}
+select{font:inherit;color:inherit;border:2px solid #6d7f96;border-radius:8px;padding:8px;min-height:48px;width:100%;background:#fff}
+.tick{list-style:none;margin:10px 0 16px;padding:0;display:grid;gap:8px}
+.tick label{display:flex;align-items:center;gap:12px;min-height:48px;border:2px solid #6d7f96;border-radius:8px;padding:6px 14px;cursor:pointer}
+.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--blue)}
+#find{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:12px}#find label{font-weight:bold;flex:1 1 200px}
+.hits{border:2px solid #6d7f96;border-radius:8px;margin-bottom:22px;overflow:auto;font:18px/1.6 Consolas,"BIZ UDGothic","MS Gothic",monospace}
+.hits p{margin:0;padding:8px 14px;font-family:"BIZ UDPGothic","Yu Gothic UI",Meiryo,sans-serif}
+mark{background:#ffd9b5;color:inherit;font-weight:bold}
+.next-cost{border:2px solid #6d7f96;border-radius:8px;padding:10px 16px;margin-bottom:18px}.next-cost b{font-size:24px}
+@media(max-width:700px){.sheet th,.sheet td{padding:6px 7px}}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><a href="index.html">← 体験ラボの一覧</a><h1>要件・仕様変更</h1></div></header>
+<nav id="tabs" aria-label="課題"></nav>
+<main><section id="task" aria-live="polite"></section><section id="bench"></section></main>
+<section class="next"><h2>本物のコードで試す</h2><p>本編は「出席管理システム」です。変更の依頼を受けて、Java のコードを直します。途中で、次の依頼も届きます。依頼は、授業の中で講師から受け取ります。IntelliJ IDEA で「リポジトリのクローン」を選び、次の URL を貼り付けます。始め方は、クローンした中の README.md にあります。</p><p><code>https://github.com/user00-practice/reqchange-taiken-student.git</code></p></section>
+<p class="small">このページは、Java のコードの動きを練習用に再現したものです。Java そのものは動いていません。水族館と料金は、練習用の作りものです。</p>
+</div><script src="practice.js"></script><script src="change-code.js"></script><script src="change.js"></script></body></html>
