@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub の共同作業｜体験ラボ</title>
+<meta name="claude:search" content="夏まつりの案内ページを2人で直しながら、Git と GitHub を使った共同作業を学ぶ練習ページ。コミット・プッシュ・プルで変更が届く様子、コンフリクトの直し方、ブランチとプルリクエストでの見直しの3つの課題がある。変更がどこまで届いたかを4つの箱の図で見せる、白い背景の日本語のページ。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="practice.css">
+<style>
+.memo{border:3px solid var(--blue);border-radius:10px;margin-bottom:20px;overflow:hidden}
+.memo h3{margin:0;padding:8px 16px;background:var(--blue);color:#fff}.memo p{margin:0;padding:12px 16px;font-size:20px}
+.places{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.places.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.places li{display:flex;flex-direction:column}
+.places em{font-style:normal;font-weight:bold;color:var(--blue);min-height:32px;white-space:nowrap}
+.box{flex:1;border:3px solid #6d7f96;border-radius:10px;padding:10px}
+.box.hot{border-color:var(--orange);background:var(--warm)}.box.bad{border-color:var(--ng);background:#fdeceb}
+.box b{display:block;font-size:20px;line-height:1.35;margin-bottom:8px}
+.box span{display:block;border:2px solid #6d7f96;border-radius:8px;background:#fff;padding:4px 8px;margin-top:6px;line-height:1.45}
+.box span.you{border-color:var(--orange)}.box span.her{border-color:var(--blue)}
+.box small{display:block;font-size:18px;font-weight:bold}.you small{color:var(--orange)}.her small{color:var(--blue)}
+.webs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:22px}.webs.one{grid-template-columns:1fr}
+.web{border:3px solid var(--ink);border-radius:10px;overflow:hidden}.web.bad{border-color:var(--ng)}
+.web h3{margin:0;padding:6px 14px;background:var(--ink);color:#fff}.web.bad h3{background:var(--ng)}
+.pg{padding:12px 16px;font-size:20px;line-height:1.5}.pg h1{font-size:26px;margin:0 0 8px;color:#b3190f}.pg p{margin:0 0 4px}
+.diff .tx{padding-left:12px}.row.minus{background:#fdeceb}.row.plus{background:#e2f5e9}.row.mark{background:#ffd9b5;font-weight:bold}
+.code{border-radius:8px;margin-bottom:22px}
+.cap{font-weight:bold;font-size:21px;margin:0 0 6px}
+.tick{list-style:none;margin:10px 0 16px;padding:0;display:grid;gap:8px}
+.tick label{display:flex;align-items:center;gap:12px;min-height:48px;border:2px solid #6d7f96;border-radius:8px;padding:6px 14px;cursor:pointer}
+.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--blue)}
+@media(max-width:700px){.places,.places.three,.webs{grid-template-columns:minmax(0,1fr)}.places em{min-height:0}}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><a href="index.html">← 体験ラボの一覧</a><h1>GitHub の共同作業</h1></div></header>
+<nav id="tabs" aria-label="課題"></nav>
+<main><section id="task" aria-live="polite"></section><section id="bench"></section></main>
+<section class="next"><h2>本物の道具では</h2><p>VSCode・PyCharm・IntelliJ IDEA にも、「コミット」「プッシュ」「プル」のボタンやメニューがあります。名前や場所は少しずつ違いますが、変更が進む順番は、このページと同じです。本編は準備中です。</p></section>
+<p class="small">このページは、Git と GitHub の動きを練習用に再現したものです。実際にはどこにも送っていません。夏まつりと石田さんは、練習用の作りものです。</p>
+</div><script src="practice.js"></script><script src="team-code.js"></script><script src="team.js"></script></body></html>

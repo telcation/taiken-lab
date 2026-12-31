@@ -13,6 +13,7 @@
 | `flower.html` | HTML/CSS フレームワーク（花店のページ） | `user00-practice/html-css-experience-materials` |
 | `order.html` | リアクティブ Web アプリ（フードコートの呼び出し画面） | `user00-practice/reactive-taiken-student` |
 | `change.html` | 要件・仕様変更（水族館の入館料） | `user00-practice/reqchange-taiken-student`（Java）、`user00-practice/reqchange-taiken-python-student`（Python） |
+| `team.html` | GitHub の共同作業（夏まつりの案内ページ） | 準備中 |
 
 機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
@@ -21,7 +22,7 @@
 - 本編の答えが先に分からないように、題材は本編と変えています。
 - 練習の答えは JavaScript の中に入っていて、公開すると誰でも読めます。成績の評価には使わないでください。
 - 進み具合と報告書は、開いているタブの中だけに残ります。サーバーには何も送りません。
-- 画面の Java・Python のコードと動きは、JavaScript で再現しています。`library-app.js`・`tdd-code.js`・`dice-code.js`・`notify-code.js`・`api-code.js`・`change-code.js` を変えたら、画面の動きも同じになるように直してください。
+- 画面の Java・Python のコードと、Git の動きは、JavaScript で再現しています。`library-app.js`・`tdd-code.js`・`dice-code.js`・`notify-code.js`・`api-code.js`・`change-code.js`・`team-code.js` を変えたら、画面の動きも同じになるように直してください。
 
 ## ファイル
 
@@ -34,3 +35,4 @@
 - HTML/CSS フレームワーク：`flower.html`・`flower.js`・`flower-code.js`・`bootstrap.min.css`（Bootstrap 5.3.3。MIT ライセンス。書き換えない）。見本は、画面に出しているコードをそのままブラウザで表示しています
 - リアクティブ Web アプリ：`order.html`・`order.js`・`order-code.js`。画面に出しているコードを、早送りの時計でそのまま動かして図にしています
 - 要件・仕様変更：`change.html`・`change.js`・`change-code.js`。画面に出る水族館と料金は作りものです
+- GitHub の共同作業：`team.html`・`team.js`・`team-code.js`。Git と GitHub の動きを再現しています。夏まつりと石田さんは作りものです
