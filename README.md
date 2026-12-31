@@ -1,0 +1,26 @@
+# 体験ラボ
+
+プログラミング初心者向けの体験教材です。ブラウザで開くだけで動きます。インストールは不要です。
+
+| ページ | 内容 | 本編（IDE で行う演習） |
+|---|---|---|
+| `index.html` | 入口。体験を選ぶ | |
+| `incident.html` | 障害対応・ログ調査（図書貸出システム） | `user00-practice/IncidentResponseExperience` |
+| `tdd.html` | テスト駆動開発（送料の計算） | `user00-practice/01_tdd_java-student` |
+| `dice.html` | オブジェクト指向（サイコロ対決） | `user00-practice/janken-oop-taiken-student` |
+
+制御体験ラボ（`telcation/control-lab`）へは、入口からリンクしています。
+
+## 決まり
+
+- 本編の答えが先に分からないように、題材は本編と変えています。
+- 練習の答えは JavaScript の中に入っていて、公開すると誰でも読めます。成績の評価には使わないでください。
+- 進み具合と報告書は、開いているタブの中だけに残ります。サーバーには何も送りません。
+- 画面の Java コードと動きは、JavaScript で再現しています。`library-app.js`・`tdd-code.js`・`dice-code.js` を変えたら、画面の動きも同じになるように直してください。
+
+## ファイル
+
+- 共通：`lab.css`（全体）、`practice.css`・`practice.js`（練習ページ）、`class_logo.png`
+- 障害対応：`incident.html`・`incident.css`・`incident.js`・`library-app.js`
+- TDD：`tdd.html`・`tdd.js`・`tdd-code.js`
+- サイコロ対決：`dice.html`・`dice.js`・`dice-code.js`

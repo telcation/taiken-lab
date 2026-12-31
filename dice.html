@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>サイコロ対決｜体験ラボ</title>
+<meta name="claude:search" content="サイコロ対決のゲームを題材に、オブジェクト指向の利点を体験する練習ページ。参加者を増やし、2つの書き方で変わる行数を比べる。役割分けと継承の課題もある。白い背景に色のついたサイコロが並ぶ日本語のページ。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="practice.css">
+<style>
+#table{background:#0a55c4;color:#fff;border-radius:12px;padding:18px;margin-bottom:18px}
+#dice{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:12px;text-align:center}
+#dice svg{width:80px;height:80px;display:block;margin:4px auto}#dice .win rect{stroke:#f07c13;stroke-width:9}
+#say{font-weight:bold;font-size:21px;margin:12px 0 0;min-height:1.7em}
+.compare{margin-bottom:18px}.compare div{display:grid;grid-template-columns:8.5em minmax(0,1fr);align-items:center;gap:10px;margin:8px 0}
+.compare i{display:flex;align-items:center;font-style:normal;font-weight:bold;gap:10px}.compare i::before{content:"";height:30px;width:var(--w);background:var(--orange);border-radius:4px;flex:none;max-width:calc(100% - 5em)}
+.compare .b i::before{background:var(--blue)}
+#code{height:520px}
+.duty{display:grid;gap:8px;border-bottom:2px solid var(--line);padding:10px 0}.duty .bar{margin:0}
+.duty button{font-size:18px;padding:4px 14px}.duty button[aria-pressed=true]{background:var(--blue);color:#fff}
+.duty .r{font-weight:bold;color:var(--ok)}.duty .x{font-weight:bold;color:var(--ng)}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><a href="index.html">← 体験ラボの一覧</a><h1>サイコロ対決で学ぶオブジェクト指向</h1></div></header>
+<nav id="tabs" aria-label="課題"></nav>
+<main><section id="task" aria-live="polite"></section><section>
+<div id="table"><div id="dice"></div><p id="say" role="status"></p></div>
+<div class="bar"><button type="button" class="main" id="roll">サイコロを振る</button><button type="button" id="less">CPUを減らす</button><button type="button" id="more">CPUを増やす</button></div>
+<div id="compare"></div>
+<div class="files" id="files"></div><div id="code" class="code" tabindex="0"></div></section></main>
+<section class="next"><h2>本物のコードで試す</h2><p>本編は「じゃんけん」です。IntelliJ IDEA で「リポジトリのクローン」を選び、次の URL を貼り付けます。</p><p><code>https://github.com/user00-practice/janken-oop-taiken-student.git</code></p></section>
+<p class="small">このページは、Java の動きを練習用に再現したものです。Java そのものは動いていません。</p>
+</div><script src="practice.js"></script><script src="dice-code.js"></script><script src="dice.js"></script></body></html>

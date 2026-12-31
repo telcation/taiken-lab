@@ -1,0 +1,46 @@
+/* 練習ページ共通 */
+#tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}
+#tabs button{justify-content:flex-start;text-align:left}
+#tabs button[aria-pressed=true]{background:var(--blue);color:#fff}
+main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:30px;align-items:start}
+.story{background:var(--warm);border-radius:10px;padding:14px 18px;margin-bottom:16px}
+.steps{list-style:none;margin:0;padding:0}
+.steps>li{border-top:2px solid var(--line);padding:14px 0}
+.steps>li.wait{color:#5b6a7d}
+.steps h3{display:flex;gap:10px;align-items:baseline}
+.steps h3 span{flex:none;font-size:18px;border:2px solid;border-radius:6px;padding:0 8px}
+.steps li.done h3 span{background:var(--ok);border-color:var(--ok);color:#fff}
+.steps li.now h3 span{background:var(--orange);border-color:var(--orange);color:#fff}
+.opts{display:grid;gap:10px;margin:10px 0}
+.opts button{justify-content:flex-start;text-align:left;font-size:18px;font-weight:normal;color:var(--ink);border-color:#6d7f96}
+.fb{border-radius:8px;padding:10px 14px;margin:10px 0;border:2px solid var(--ng);color:var(--ng)}
+.fb.ok{border-color:var(--ok);color:var(--ok)}
+.hint{background:var(--pale);border-radius:8px;padding:10px 14px;margin:10px 0 0}
+.checks{margin:6px 0;padding:0;list-style:none}
+.checks b{display:inline-block;min-width:4em}
+.checks .y b{color:var(--ok)}.checks .n b{color:var(--orange)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.files{display:flex;flex-wrap:wrap;gap:6px}
+.files button{border-radius:8px 8px 0 0;border-bottom:0;font-size:18px;padding:4px 16px}
+.files button[aria-pressed=true]{background:var(--blue);color:#fff}
+.row{display:grid;grid-template-columns:34px 52px max-content;min-width:100%;width:max-content;white-space:pre}
+.row.wide{white-space:pre-wrap;width:100%;grid-template-columns:34px 52px minmax(0,1fr);overflow-wrap:anywhere}
+.row>*{min-height:29px}
+.row .bp{min-height:29px;padding:0;border:0;border-radius:0;background:none}
+.row .bp:hover:not(:disabled){box-shadow:none}
+.row button.bp::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid #c3cddb}
+.row button.bp[aria-pressed=true]::before{background:#d5261a;border-color:#d5261a}
+.row .no{min-height:29px;padding:0 10px 0 0;border:0;border-radius:0;background:none;color:#4a5a70;font:inherit;justify-content:flex-end;border-right:1px solid var(--line)}
+.row .tx{padding:0 18px 0 12px;cursor:pointer}
+.row:hover{background:#f3f7fd}
+.row.added{background:#e2f5e9}.row.pick{background:#ffe0bf;box-shadow:inset 5px 0 var(--orange)}.row.stop{background:#bfd8ff;box-shadow:inset 5px 0 var(--blue)}
+.row.bad{color:var(--ng);font-weight:bold}
+.empty{padding:16px;font-family:inherit}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 26px;margin-bottom:16px}
+.fields label{font-weight:bold}.fields textarea{display:block;font-weight:normal;margin-top:4px}
+.small{margin-top:30px;color:#4a5a70}
+.next{border-top:3px solid var(--blue);margin-top:44px;padding-top:22px}
+.code{overflow:auto;border:2px solid var(--blue);border-radius:0 0 8px 8px;font:18px/1.6 Consolas,"BIZ UDGothic","MS Gothic",monospace;position:relative}
+.row.two{grid-template-columns:52px max-content}.row.two .no{cursor:default;text-align:right}.row.two .tx{cursor:text}.row.file{background:var(--pale);font-weight:bold}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){#tabs,.fields{grid-template-columns:minmax(0,1fr)}}

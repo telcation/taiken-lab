@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>体験ラボ</title>
+<meta name="claude:search" content="プログラミング初心者向けの体験教材の入口ページ。ブラウザで動かせる体験と、準備中の体験をカードで選ぶ。白い背景に青とオレンジの絵が並ぶ日本語のページ。体験シリーズの一覧。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css">
+<style>
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:26px 0 38px;padding:0;list-style:none;border-block:3px solid var(--blue)}
+.how li{padding:16px 22px}.how li+li{border-left:2px solid var(--line)}
+.how b{display:block;font-size:23px;color:var(--blue)}
+.live{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-bottom:46px}
+.live a{display:flex;flex-direction:column;color:inherit;text-decoration:none;border:3px solid var(--blue);border-radius:14px;overflow:hidden}
+.live a:hover{box-shadow:0 0 0 5px #0a55c433}
+.live svg{display:block;width:100%;height:auto}
+.live div{padding:18px 22px 22px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.live p{flex:1}
+.soon{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin:0;padding:0;list-style:none}
+.soon li{border-top:2px solid var(--line);padding:14px 0}
+.soon b{display:block;font-size:20px}
+@media(max-width:760px){.how,.live,.soon{grid-template-columns:1fr}.how li+li{border:0;border-top:2px solid var(--line)}}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><h1>体験ラボ</h1><p>ブラウザで動かして、必要なところを何度でも練習できます。インストールは不要です。</p></div></header>
+<ol class="how"><li><b>1　動かす</b>まずデモを操作して、何が起きるかを見ます。</li><li><b>2　練習する</b>課題を選び、ヒントを見ながら解きます。</li><li><b>3　本物で試す</b>PyCharm や IntelliJ IDEA で、コードを動かします。</li></ol>
+<h2>いま使える体験</h2>
+<div class="live">
+<a href="incident.html"><svg viewBox="0 0 600 260" aria-hidden="true"><path fill="#0a55c4" d="M0 0H600V260H0Z"/><path fill="#083f94" d="M0 214H600V260H0Z"/><rect x="92" y="34" width="330" height="190" rx="10" fill="#fff"/><path fill="#cfe0fb" d="M92 44a10 10 0 0 1 10-10H412a10 10 0 0 1 10 10V62H92Z"/><g fill="#9fb4d2"><rect x="116" y="80" width="150" height="11" rx="5"/><rect x="138" y="104" width="210" height="11" rx="5"/><rect x="138" y="152" width="170" height="11" rx="5"/><rect x="116" y="176" width="120" height="11" rx="5"/></g><rect x="104" y="122" width="306" height="22" fill="#ffd9b5"/><rect x="138" y="128" width="190" height="11" rx="5" fill="#c85a00"/><circle cx="118" cy="133" r="7" fill="#d5261a"/><path d="M448 180L520 238" stroke="#f07c13" stroke-width="26" stroke-linecap="round"/><circle cx="396" cy="136" r="62" fill="#fff" fill-opacity=".35" stroke="#10223a" stroke-width="14"/><path d="M362 112a42 42 0 0 1 30-18" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/></svg>
+<div><h3>障害対応・ログ調査</h3><p>エラーの出るアプリを動かし、エラー表示・デバッガ・ログを使って原因を探して直します。</p><span class="button main">体験を始める</span></div></a>
+<a href="tdd.html"><svg viewBox="0 0 600 260" aria-hidden="true"><path fill="#fff1e2" d="M0 0H600V260H0Z"/><path fill="#ffd9b5" d="M0 214H600V260H0Z"/><g stroke-width="14" fill="#fff"><circle cx="150" cy="118" r="62" stroke="#b3190f"/><circle cx="450" cy="118" r="62" stroke="#0b6b3a"/></g><path d="M126 94l48 48M174 94l-48 48" stroke="#b3190f" stroke-width="16" stroke-linecap="round"/><path d="M420 120l22 24 40-50" stroke="#0b6b3a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M240 118H346" stroke="#0a55c4" stroke-width="18" stroke-linecap="round"/><path d="M326 88l34 30-34 30" fill="none" stroke="#0a55c4" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><h3>テスト駆動開発（TDD）</h3><p>送料の計算を題材に、テストを先に書いて、赤から緑へ進めます。間違いを見つけやすい値も探します。</p><span class="button main">体験を始める</span></div></a>
+<a href="dice.html"><svg viewBox="0 0 600 260" aria-hidden="true"><path fill="#0b6b8a" d="M0 0H600V260H0Z"/><path fill="#075269" d="M0 204H600V260H0Z"/><g fill="#043a4b"><ellipse cx="164" cy="222" rx="80" ry="10"/><ellipse cx="312" cy="222" rx="68" ry="9"/><ellipse cx="454" cy="222" rx="68" ry="9"/></g><rect x="88" y="66" width="152" height="152" rx="26" fill="#fff"/><g fill="#10223a"><circle cx="126" cy="104" r="13"/><circle cx="202" cy="104" r="13"/><circle cx="126" cy="142" r="13"/><circle cx="202" cy="142" r="13"/><circle cx="126" cy="180" r="13"/><circle cx="202" cy="180" r="13"/></g><rect x="252" y="98" width="120" height="120" rx="22" fill="#ffb066"/><g fill="#10223a"><circle cx="284" cy="130" r="11"/><circle cx="312" cy="158" r="11"/><circle cx="340" cy="186" r="11"/></g><rect x="394" y="98" width="120" height="120" rx="22" fill="#cfe0fb"/><circle cx="454" cy="158" r="17" fill="#d5261a"/></svg>
+<div><h3>サイコロ対決で学ぶオブジェクト指向</h3><p>参加者を増やしながら、2つの書き方を比べます。後から変えやすいコードの理由が分かります。</p><span class="button main">体験を始める</span></div></a>
+<a href="https://telcation.github.io/control-lab/"><svg viewBox="0 0 600 260" aria-hidden="true"><path fill="#ffe3c4" d="M0 0H600V260H0Z"/><path fill="#e9a662" d="M0 214H600V260H0Z"/><rect x="48" y="36" width="150" height="126" fill="#8fd0ea" stroke="#fff" stroke-width="10"/><path d="M123 36V162M48 99H198" stroke="#fff" stroke-width="7"/><rect x="246" y="36" width="190" height="56" rx="12" fill="#fff"/><path d="M262 78H420" stroke="#10223a" stroke-width="7"/><path d="M288 104l-14 34M341 104v34M394 104l14 34" stroke="#c85a00" stroke-width="6" stroke-linecap="round"/><path d="M500 214V150L430 176" stroke="#0a55c4" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="500" cy="150" r="17" fill="#10223a"/><rect x="470" y="204" width="62" height="18" rx="5" fill="#10223a"/><path d="M430 176v18" stroke="#10223a" stroke-width="8"/><rect x="408" y="192" width="44" height="22" fill="#f07c13"/><path d="M80 214V184a14 14 0 0 1 14-14H226a14 14 0 0 1 14 14v30Z" fill="#0a55c4"/></svg>
+<div><h3>制御体験ラボ</h3><p>空調・ロボットアーム・ハノイの塔を動かし、制御のしかたで結果がどう変わるかを比べます。</p><span class="button main">体験を始める</span></div></a>
+</div>
+<h2>準備中の体験</h2>
+<ul class="soon" id="soon"></ul>
+</div><script>
+{const list=[["HTML/CSS フレームワーク","クラスを付け外しして、見た目の変化を見る"],["API 連携","成功・認証エラー・時間切れの応答を試す"],["リアクティブ Web アプリ","2つのチャットで、通信のしかたを比べる"],["要件・仕様変更","変更の依頼から、影響する場所を探す"],["Linux のコマンド","練習用の画面で、基本のコマンドを打つ"],["システム開発","完成したアプリを触り、開発の流れをたどる"],["GitHub の共同作業","コミットやプッシュの動きを図で見る"],["Excel VBA と生成AI","AI への頼み方で、結果がどう変わるかを比べる"],["LINE・Gmail への通知","通知が送られるまでの流れを見る"]];
+document.getElementById("soon").innerHTML=list.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join("")}
+</script></body></html>

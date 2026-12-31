@@ -1,0 +1,22 @@
+:root{color-scheme:light;--ink:#10223a;--blue:#0a55c4;--orange:#c85a00;--line:#b9c6d8;--pale:#eaf2ff;--warm:#fff1e2;--ok:#0b6b3a;--ng:#b3190f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.7 "BIZ UDPGothic","Yu Gothic UI","Hiragino Sans",Meiryo,sans-serif;overflow-x:clip}
+.wrap{max-width:1360px;margin:auto;padding:20px max(16px,3vw) 48px}
+h1{font-size:clamp(32px,4vw,48px);line-height:1.2;margin:0}
+h2{font-size:26px;line-height:1.35;margin:0 0 10px}
+h3{font-size:21px;margin:0 0 6px}
+p{margin:0 0 14px}
+a{color:var(--blue)}
+button,.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 20px;border:2px solid var(--blue);border-radius:8px;background:#fff;color:var(--blue);font-family:inherit;font-weight:bold;font-size:20px;line-height:1.4;text-decoration:none;cursor:pointer}
+button.main,.button.main{background:var(--blue);color:#fff}
+button:hover:not(:disabled),.button:hover{box-shadow:0 0 0 3px #0a55c433}
+button:disabled{border-color:#8b99ab;color:#5b6a7d;background:#f2f4f7;cursor:not-allowed}
+:focus-visible{outline:3px solid #f07c13;outline-offset:2px}
+input,textarea{font-family:inherit;font-size:18px;line-height:1.6;color:inherit;border:2px solid #6d7f96;border-radius:8px;padding:8px 12px;background:#fff;min-height:48px;width:100%}
+code,pre{font-family:Consolas,"BIZ UDGothic","MS Gothic",monospace}
+.top{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:18px}
+.top img{width:84px;height:auto}
+.top div{flex:1 1 300px}
+.top p{margin:4px 0 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

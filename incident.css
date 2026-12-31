@@ -1,0 +1,15 @@
+/* 障害対応・ログ調査 */
+#console{height:300px;overflow:auto;border:2px solid #6d7f96;border-radius:8px 8px 0 0;padding:10px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font:18px/1.55 Consolas,"BIZ UDGothic","MS Gothic",monospace}
+#console .in{color:var(--ok);font-weight:bold}#console .err{color:var(--ng)}#console .sys{color:#4a5a70}
+.jump{display:inline;min-height:0;padding:0;border:0;border-radius:2px;background:none;color:var(--blue);font:inherit;text-decoration:underline}
+#form{display:flex;gap:10px;align-items:center;border:2px solid #6d7f96;border-top:0;border-radius:0 0 8px 8px;padding:10px 12px}
+#form label{flex:none;font-weight:bold}#form button{flex:none}
+#quick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px;min-height:48px;align-items:center}
+#quick button{padding:4px 14px;font-size:18px}
+#paused{background:var(--pale);border:3px solid var(--blue);border-radius:10px;padding:14px 18px;margin-bottom:18px}
+#paused .bar{margin:12px 0 0}
+#vars div{display:grid;grid-template-columns:7em minmax(0,1fr);border-top:1px solid var(--line);padding:4px 0;font-family:Consolas,"BIZ UDGothic",monospace;overflow-wrap:anywhere}
+#tip{margin:0;background:var(--blue);color:#fff;padding:6px 14px;font-size:18px}
+#code{height:520px;overflow:auto;border:2px solid var(--blue);border-radius:0 0 8px 8px;font:18px/1.6 Consolas,"BIZ UDGothic","MS Gothic",monospace;position:relative}
+#report,#next{border-top:3px solid var(--blue);margin-top:44px;padding-top:22px}
+@media(max-width:700px){#form{flex-wrap:wrap}#form input{flex:1 1 150px;width:auto}#code{height:420px}}
