@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>システム開発｜体験ラボ</title>
+<meta name="claude:search" content="公民館の部屋の予約を題材に、システム開発の流れを学ぶ練習ページ。完成したアプリを触ってから、何を記録するかを決める、部品をつないで動かないところを直す、作る順番を決める、の3つの課題がある。Python のコード、テストの結果の表、4週間の予定の図が並ぶ、白い背景の日本語のページ。要件定義、設計、テスト、ウォーターフォールとアジャイルの練習。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="practice.css">
+<style>
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;list-style:none;margin:0 0 22px;padding:0}
+.flow li{border:2px solid var(--line);border-radius:8px;padding:6px 12px;color:#4a5a70}
+.flow li.on{border-color:var(--orange);background:var(--warm);color:var(--ink);font-weight:bold}
+.paper{border:3px solid var(--blue);border-radius:10px;margin-bottom:20px;overflow:hidden}
+.paper h3{margin:0;padding:8px 16px;background:var(--blue);color:#fff}.paper ol,.paper ul{margin:0;padding:12px 16px 12px 44px;font-size:20px}.paper p{margin:0;padding:12px 16px}
+.sheet{border-collapse:collapse;width:100%;margin-bottom:20px}.sheet caption{text-align:left;font-weight:bold;font-size:21px;padding-bottom:4px}
+.sheet th,.sheet td{border:2px solid var(--line);padding:6px 10px;text-align:left}.sheet thead th{background:var(--pale)}
+.sheet .n{background:#fdeceb;color:var(--ng);font-weight:bold}.sheet .y{background:#e2f5e9}.sheet small{display:block;font-size:18px}
+.app{border:3px solid #10223a;border-radius:12px;overflow:hidden}.app>h3{margin:0;padding:10px 18px;background:#10223a;color:#fff}.app>div{padding:18px}
+.app form{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 20px;margin-bottom:20px}.app label{font-weight:bold}.app button{justify-self:start}
+select{display:block;font:inherit;font-weight:normal;color:inherit;border:2px solid #6d7f96;border-radius:8px;padding:8px;min-height:48px;width:100%;background:#fff}
+.tick{list-style:none;margin:10px 0 16px;padding:0;display:grid;gap:8px}
+.tick label{display:flex;align-items:center;gap:12px;min-height:48px;border:2px solid #6d7f96;border-radius:8px;padding:6px 14px;cursor:pointer}
+.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--blue)}
+.order{margin:0 0 14px;padding:0 0 0 32px;font-size:20px;font-weight:bold}
+.plan{margin-bottom:22px}.weeks,.lane{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:center}
+.weeks div{display:grid;border-left:2px solid var(--line)}.weeks span{border-right:2px solid var(--line);text-align:center}
+.lane{min-height:44px;border-top:2px solid var(--line)}
+.track{position:relative;height:32px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px var(--w))}
+.track i{position:absolute;top:3px;height:26px;border-radius:5px;background:var(--blue)}.track i.fix{background:var(--orange)}.track i.late{background:repeating-linear-gradient(45deg,var(--ng) 0 8px,#e58a83 8px 14px)}
+.track::after{content:"";position:absolute;top:-6px;bottom:-6px;left:var(--open);border-left:5px solid var(--ng)}
+.openday{color:var(--ng);font-weight:bold;text-align:right}
+@media(max-width:700px){.app form{grid-template-columns:minmax(0,1fr)}.flow{display:flex;flex-wrap:wrap;gap:6px}.flow li{padding:2px 8px}.sheet th,.sheet td{padding:6px 7px;overflow-wrap:anywhere}.weeks,.lane{grid-template-columns:minmax(0,1fr);gap:0;padding:6px 0}.weeks>b{display:none}}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><a href="index.html">← 体験ラボの一覧</a><h1>システム開発</h1></div></header>
+<nav id="tabs" aria-label="課題"></nav>
+<ol class="flow" id="flow" aria-label="開発の流れ"></ol>
+<main><section id="task" aria-live="polite"></section><section id="bench"></section></main>
+<section class="next"><h2>本物のコードで試す</h2><p>本編は「出席管理システム」です。いま準備中です。授業で使うときに、講師が案内します。</p></section>
+<p class="small">このページは、Python のコードの動きを練習用に再現したものです。Python そのものは動いていません。公民館・団体・電話番号は、練習用の作りものです。</p>
+</div><script src="practice.js"></script><script src="room-code.js"></script><script src="room.js"></script></body></html>
