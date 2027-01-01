@@ -14,7 +14,7 @@
 | `order.html` | リアクティブ Web アプリ（フードコートの呼び出し画面） | `user00-practice/reactive-taiken-student` |
 | `change.html` | 要件・仕様変更（水族館の入館料） | `user00-practice/reqchange-taiken-student`（Java）、`user00-practice/reqchange-taiken-python-student`（Python） |
 | `team.html` | GitHub の共同作業（夏まつりの案内ページ） | `user00-practice/team-practice` |
-| `linux.html` | Linux のコマンド（島の気象観測所のサーバー） | 準備中 |
+| `linux.html` | Linux のコマンド（島の気象観測所のサーバー） | `user00-practice/linux-taiken-student` |
 
 機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
