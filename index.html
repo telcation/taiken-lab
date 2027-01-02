@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>体験ラボ</title>
-<meta name="claude:search" content="プログラミング初心者向けの体験教材の入口ページ。ブラウザで動かせる体験と、準備中の体験をカードで選ぶ。白い背景に青とオレンジの絵が並ぶ日本語のページ。体験シリーズの一覧。">
+<meta name="claude:search" content="プログラミング初心者向けの体験教材の入口ページ。ブラウザで動かせる体験をカードで選ぶ。白い背景に青とオレンジの絵が並ぶ日本語のページ。体験シリーズの一覧。">
 <link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css">
 <style>
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:26px 0 38px;padding:0;list-style:none;border-block:3px solid var(--blue)}
@@ -13,10 +13,7 @@
 .live svg{display:block;width:100%;height:auto}
 .live div{padding:18px 22px 22px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
 .live p{flex:1}
-.soon{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin:0;padding:0;list-style:none}
-.soon li{border-top:2px solid var(--line);padding:14px 0}
-.soon b{display:block;font-size:20px}
-@media(max-width:760px){.how,.live,.soon{grid-template-columns:1fr}.how li+li{border:0;border-top:2px solid var(--line)}}
+@media(max-width:760px){.how,.live{grid-template-columns:1fr}.how li+li{border:0;border-top:2px solid var(--line)}}
 </style></head><body><div class="wrap">
 <header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><h1>体験ラボ</h1><p>ブラウザで動かして、必要なところを何度でも練習できます。インストールは不要です。</p></div></header>
 <ol class="how"><li><b>1　動かす</b>まずデモを操作して、何が起きるかを見ます。</li><li><b>2　練習する</b>課題を選び、ヒントを見ながら解きます。</li><li><b>3　本物で試す</b>PyCharm や IntelliJ IDEA で、コードを動かします。</li></ol>
@@ -44,12 +41,9 @@
 <div><h3>Linux のコマンド</h3><p>島の気象観測所のサーバーを、コマンドだけで操作します。記録の書き足し、大量の記録からの探し方、動かせないプログラムの直し方を、黒い窓に打って練習します。</p><span class="button main">体験を始める</span></div></a>
 <a href="room.html"><svg viewBox="0 0 600 260" aria-hidden="true"><path fill="#1f5fa8" d="M0 0H600V260H0Z"/><g stroke="#4f86c4" stroke-width="2"><path d="M0 44H300M0 88H300M0 132H300M0 176H300M0 220H300M44 0V260M88 0V260M132 0V260M176 0V260M220 0V260M264 0V260"/></g><path fill="#fff1e2" d="M300 0H600V260H300Z"/><path fill="#8fbf7a" d="M300 214H600V260H300Z"/><path d="M62 214V112L300 36M62 214H300M104 214V146H154V214M196 138H262V182H196Z" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="16 9"/><path fill="#ffb066" d="M300 112H538V214H300Z"/><path fill="#b3190f" d="M300 36L572 118H300Z"/><path fill="#10223a" d="M446 146h50v68h-50Z"/><path fill="#8fd0ea" stroke="#fff" stroke-width="7" d="M338 138h66v44h-66Z"/><path d="M371 138v44" stroke="#fff" stroke-width="6"/><path d="M300 10V250" stroke="#10223a" stroke-width="8"/></svg>
 <div><h3>システム開発</h3><p>公民館の部屋の予約アプリを題材に、開発の流れをたどります。何を記録するか、部品をつなぐと動かない理由、作る順番の決め方を練習します。</p><span class="button main">体験を始める</span></div></a>
+<a href="vba.html"><svg viewBox="0 0 600 260" aria-hidden="true"><path fill="#0b6b3a" d="M0 0H600V260H0Z"/><path fill="#084f2b" d="M0 214H600V260H0Z"/><rect x="48" y="34" width="290" height="192" rx="8" fill="#fff"/><path fill="#cfe9d9" d="M48 42a8 8 0 0 1 8-8H330a8 8 0 0 1 8 8V66H48Z"/><path fill="#ffd9b5" d="M48 130H338V162H48Z"/><path d="M48 66H338M48 98H338M48 130H338M48 162H338M48 194H338M100 34V226M180 34V226M260 34V226" stroke="#9fb4d2" stroke-width="4"/><path fill="#fff1e2" d="M392 40H540a20 20 0 0 1 20 20V136a20 20 0 0 1-20 20H444l-34 34V156h-18a20 20 0 0 1-20-20V60a20 20 0 0 1 20-20Z"/><path fill="#f07c13" d="M466 58q6 34 40 40q-34 6-40 40q-6-34-40-40q34-6 40-40Z"/></svg>
+<div><h3>Excel VBA と生成AI</h3><p>マラソン大会の申込名簿を題材に、AI に Excel のマクロを書いてもらいます。頼み方、結果の確かめ方、データを消す前の備えを練習します。</p><span class="button main">体験を始める</span></div></a>
 <a href="https://telcation.github.io/control-lab/"><svg viewBox="0 0 600 260" aria-hidden="true"><path fill="#ffe3c4" d="M0 0H600V260H0Z"/><path fill="#e9a662" d="M0 214H600V260H0Z"/><rect x="48" y="36" width="150" height="126" fill="#8fd0ea" stroke="#fff" stroke-width="10"/><path d="M123 36V162M48 99H198" stroke="#fff" stroke-width="7"/><rect x="246" y="36" width="190" height="56" rx="12" fill="#fff"/><path d="M262 78H420" stroke="#10223a" stroke-width="7"/><path d="M288 104l-14 34M341 104v34M394 104l14 34" stroke="#c85a00" stroke-width="6" stroke-linecap="round"/><path d="M500 214V150L430 176" stroke="#0a55c4" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="500" cy="150" r="17" fill="#10223a"/><rect x="470" y="204" width="62" height="18" rx="5" fill="#10223a"/><path d="M430 176v18" stroke="#10223a" stroke-width="8"/><rect x="408" y="192" width="44" height="22" fill="#f07c13"/><path d="M80 214V184a14 14 0 0 1 14-14H226a14 14 0 0 1 14 14v30Z" fill="#0a55c4"/></svg>
 <div><h3>機械を動かして学ぶ制御とアルゴリズム</h3><p>空調・ロボットアーム・ハノイの塔を動かし、制御のしかたで結果がどう変わるかを比べます。</p><span class="button main">体験を始める</span></div></a>
 </div>
-<h2>準備中の体験</h2>
-<ul class="soon" id="soon"></ul>
-</div><script>
-{const list=[["Excel VBA と生成AI","AI への頼み方で、結果がどう変わるかを比べる"]];
-document.getElementById("soon").innerHTML=list.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join("")}
-</script></body></html>
+</div></body></html>

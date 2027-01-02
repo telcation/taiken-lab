@@ -16,6 +16,7 @@
 | `team.html` | GitHub の共同作業（夏まつりの案内ページ） | `user00-practice/team-practice` |
 | `linux.html` | Linux のコマンド（島の気象観測所のサーバー） | `user00-practice/linux-taiken-student` |
 | `room.html` | システム開発（公民館の部屋の予約） | `user00-practice/sysdev-taiken-java-student`（Java）、`user00-practice/sysdev-taiken-python-student`（Python） |
+| `vba.html` | Excel VBA と生成AI（市民マラソンの申込名簿） | 準備中 |
 
 機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
@@ -24,7 +25,7 @@
 - 本編の答えが先に分からないように、題材は本編と変えています。
 - 練習の答えは JavaScript の中に入っていて、公開すると誰でも読めます。成績の評価には使わないでください。
 - 進み具合と報告書は、開いているタブの中だけに残ります。サーバーには何も送りません。
-- 画面の Java・Python のコードと、Git・Linux の動きは、JavaScript で再現しています。`library-app.js`・`tdd-code.js`・`dice-code.js`・`notify-code.js`・`api-code.js`・`change-code.js`・`team-code.js`・`linux-code.js`・`room-code.js` を変えたら、画面の動きも同じになるように直してください。
+- 画面の Java・Python・VBA のコードと、Git・Linux の動きは、JavaScript で再現しています。`library-app.js`・`tdd-code.js`・`dice-code.js`・`notify-code.js`・`api-code.js`・`change-code.js`・`team-code.js`・`linux-code.js`・`room-code.js`・`vba-code.js` を変えたら、画面の動きも同じになるように直してください。
 
 ## ファイル
 
@@ -40,3 +41,4 @@
 - GitHub の共同作業：`team.html`・`team.js`・`team-code.js`。Git と GitHub の動きを再現しています。夏まつりと石田さんは作りものです
 - Linux のコマンド：`linux.html`・`linux.js`・`linux-code.js`。黒い窓の動き（シェル）を再現しています。使えるコマンドは、課題に要るものだけです。観測所と記録は作りものです
 - システム開発：`room.html`・`room.js`・`room-code.js`。公民館・団体・電話番号と、機能を作る日数は作りものです
+- Excel VBA と生成AI：`vba.html`・`vba.js`・`vba-code.js`。AI の返事は用意した文で、本物の AI にはつながりません。大会・名前・電話番号は作りものです

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel VBA と生成AI｜体験ラボ</title>
+<meta name="claude:search" content="市民マラソンの申込名簿を題材に、生成AI に Excel のマクロ（VBA）を作ってもらうときの頼み方と確かめ方を学ぶ練習ページ。伝えることを選ぶ、エラーが出ないのに数字が違うところを見つける、行を消すマクロを動かす前に備える、の3つの課題がある。AI との会話、VBA のコード、Excel の表が並ぶ、白い背景の日本語のページ。">
+<link rel="icon" href="class_logo.png"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="practice.css">
+<style>
+.chat{border:2px solid var(--line);border-radius:12px;padding:14px;margin-bottom:20px;display:grid;gap:10px}
+.chat p{margin:0;padding:10px 16px;border-radius:12px;white-space:pre-line;max-width:92%}
+.chat .me{justify-self:end;background:var(--pale)}.chat .ai{justify-self:start;background:#eef1f5}
+.chat b{display:block}
+.xl{margin-bottom:22px}.xl h3{display:inline-block;margin:0;padding:4px 16px;background:#0b6b3a;color:#fff;border-radius:8px 8px 0 0}
+.xl>div{overflow:auto;border:2px solid #0b6b3a}
+.xl table{border-collapse:collapse;width:100%}.xl th,.xl td{border:1px solid var(--line);padding:3px 10px;text-align:left;white-space:nowrap;height:36px}
+.xl thead th,.xl tbody th{background:#eef1f5;text-align:center;font-weight:normal;color:#4a5a70}.xl .head td{font-weight:bold}
+.xl td.num{text-align:right}.xl .off td{color:var(--ng)}.xl .at td{background:#ffe0bf}.xl .skip td{background:#fdeceb;font-weight:bold;color:var(--ng)}
+.dialog{border:3px solid #10223a;border-radius:10px;overflow:hidden;margin-bottom:22px;max-width:620px}.dialog h3{margin:0;padding:8px 16px;background:#10223a;color:#fff}.dialog p{margin:0;padding:14px 16px;white-space:pre-line;font-size:20px}
+.cap{font-weight:bold;font-size:21px;margin:0 0 4px}.code{margin-bottom:22px;border-radius:8px}
+.sheet{border-collapse:collapse;width:100%;margin-bottom:22px}.sheet caption{text-align:left;font-weight:bold;font-size:21px;padding-bottom:4px}
+.sheet th,.sheet td{border:2px solid var(--line);padding:6px 10px;text-align:left}.sheet thead th{background:var(--pale)}
+.sheet .n{background:#fdeceb;color:var(--ng);font-weight:bold}.sheet .y{background:#e2f5e9}
+.tick{list-style:none;margin:10px 0 16px;padding:0;display:grid;gap:8px}
+.tick label{display:flex;align-items:center;gap:12px;min-height:48px;border:2px solid #6d7f96;border-radius:8px;padding:6px 14px;cursor:pointer}
+.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--blue)}
+.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 16px}.counts label{font-weight:bold}.counts input{display:block;font-weight:normal}
+@media(max-width:700px){.sheet th,.sheet td{padding:6px 7px}.chat p{max-width:100%}}
+</style></head><body><div class="wrap">
+<header class="top"><img src="class_logo.png" alt="クラスロゴ" width="480" height="358"><div><a href="index.html">← 体験ラボの一覧</a><h1>Excel VBA と生成AI</h1></div></header>
+<nav id="tabs" aria-label="課題"></nav>
+<main><section id="task" aria-live="polite"></section><section id="bench"></section></main>
+<section class="next"><h2>本物の Excel で試す</h2><p>本編は準備中です。自分で試すときは、次の3つを守ります。</p><ul><li>名前・電話番号・パスワードを、AI に貼り付けない。使ってよい AI は、学校や会社の決まりに従う。</li><li>マクロを動かす前に、ファイルの控えを作る。</li><li>結果の一部を自分で数えて、合っているかを確かめる。</li></ul></section>
+<p class="small">このページの AI の返事は、練習用に用意した文です。本物の AI にはつながっていません。本物の AI は、同じ頼み方でも、毎回少し違うコードを返します。Excel と VBA の動きも、練習用に再現したものです。大会・名前・電話番号は作りものです。</p>
+</div><script src="practice.js"></script><script src="vba-code.js"></script><script src="vba.js"></script></body></html>
