@@ -16,7 +16,7 @@
 | `team.html` | GitHub の共同作業（夏まつりの案内ページ） | `user00-practice/team-practice` |
 | `linux.html` | Linux のコマンド（島の気象観測所のサーバー） | `user00-practice/linux-taiken-student` |
 | `room.html` | システム開発（公民館の部屋の予約） | `user00-practice/sysdev-taiken-java-student`（Java）、`user00-practice/sysdev-taiken-python-student`（Python） |
-| `vba.html` | Excel VBA と生成AI（市民マラソンの申込名簿） | 準備中 |
+| `vba.html` | Excel VBA と生成AI（市民マラソンの申込名簿） | `user00-practice/00_excel_vba_copilot-student` |
 
 機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
