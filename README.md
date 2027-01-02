@@ -5,7 +5,7 @@
 | ページ | 内容 | 本編（IDE で行う演習） |
 |---|---|---|
 | `index.html` | 入口。体験を選ぶ | |
-| `incident.html` | 障害対応・ログ調査（図書貸出システム） | `user00-practice/IncidentResponseExperience` |
+| `incident.html` | 障害対応・ログ調査（図書貸出システム） | `user00-practice/incident-taiken-student` |
 | `tdd.html` | テスト駆動開発（送料の計算） | `user00-practice/01_tdd_java-student` |
 | `dice.html` | オブジェクト指向（サイコロ対決） | `user00-practice/janken-oop-taiken-student` |
 | `notify.html` | 通知プログラムの失敗を直す（パン屋のお知らせ） | `telcation/notify-lab` |
