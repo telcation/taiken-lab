@@ -6,17 +6,17 @@
 |---|---|---|
 | `index.html` | 入口。体験を選ぶ | |
 | `incident.html` | 障害対応・ログ調査（図書貸出システム） | `user00-practice/incident-taiken-student` |
-| `tdd.html` | テスト駆動開発（送料の計算） | `user00-practice/01_tdd_java-student` |
+| `tdd.html` | テスト駆動開発（送料の計算） | `user00-practice/tdd-taiken-student` |
 | `dice.html` | オブジェクト指向（サイコロ対決） | `user00-practice/janken-oop-taiken-student` |
 | `notify.html` | 通知プログラムの失敗を直す（パン屋のお知らせ） | `telcation/notify-lab` |
 | `api.html` | API 連携（喫茶店の表示板と次のバス） | `user00-practice/api-renkei-taiken-student` |
-| `flower.html` | HTML/CSS フレームワーク（花店のページ） | `user00-practice/html-css-experience-materials` |
+| `flower.html` | HTML/CSS フレームワーク（花店のページ） | `user00-practice/html-css-taiken-student` |
 | `order.html` | リアクティブ Web アプリ（フードコートの呼び出し画面） | `user00-practice/reactive-taiken-student` |
-| `change.html` | 要件・仕様変更（水族館の入館料） | `user00-practice/reqchange-taiken-student`（Java）、`user00-practice/reqchange-taiken-python-student`（Python） |
+| `change.html` | 要件・仕様変更（水族館の入館料） | `user00-practice/reqchange-taiken-java-student`（Java）、`user00-practice/reqchange-taiken-python-student`（Python） |
 | `team.html` | GitHub の共同作業（夏まつりの案内ページ） | `user00-practice/team-practice` |
 | `linux.html` | Linux のコマンド（島の気象観測所のサーバー） | `user00-practice/linux-taiken-student` |
 | `room.html` | システム開発（公民館の部屋の予約） | `user00-practice/sysdev-taiken-java-student`（Java）、`user00-practice/sysdev-taiken-python-student`（Python） |
-| `vba.html` | Excel VBA と生成AI（市民マラソンの申込名簿） | `user00-practice/00_excel_vba_copilot-student` |
+| `vba.html` | Excel VBA と生成AI（市民マラソンの申込名簿） | `user00-practice/vba-taiken-student` |
 
 機械を動かして学ぶ制御とアルゴリズム（`telcation/control-lab`）へは、入口からリンクしています。
 
